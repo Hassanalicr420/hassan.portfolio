@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Talk with Solara about rooftop solar for your home.">
+  <title>Get in touch — Solara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Solara home"><span class="brand-mark">s</span>solara<span class="brand-dot">.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="about.html">Our story</a><a class="active" href="contact.html" aria-current="page">Contact</a>
+    </nav>
+    <a class="button button-small header-cta" href="contact.html">Get a quote <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <section class="contact-wrap">
+      <div class="contact-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Let's start a conversation</p>
+        <h1>Tell us what<br>you’re <span>dreaming up.</span></h1>
+        <p class="page-lead">Questions, curiosity, big sunny plans — we’re all ears. Share a little about your home and our team will be in touch.</p>
+        <div class="contact-detail"><span class="contact-detail-icon">✳</span><div><strong>Real people, ready to help</strong><p>Monday–Friday, 9am–5pm</p></div></div>
+        <div class="contact-detail"><span class="contact-detail-icon">↗</span><div><strong>Prefer email?</strong><p><a href="mailto:hello@solara.example">hello@solara.example</a></p></div></div>
+      </div>
+      <form class="contact-form">
+        <p class="form-heading">A few details to get us started</p>
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" required>
+        <label for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label for="postcode">Home postcode</label>
+        <input id="postcode" name="postcode" type="text" placeholder="Your postcode" autocomplete="postal-code">
+        <label for="interest">What are you interested in?</label>
+        <select id="interest" name="interest">
+          <option value="">Choose one</option><option>Solar panels</option><option>Solar panels and battery</option><option>Just exploring</option>
+        </select>
+        <label for="message">Anything else we should know? <span>(optional)</span></label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us a little about your home or questions…"></textarea>
+        <button class="button form-submit" type="button">Send your note <span aria-hidden="true">↗</span></button>
+        <p class="form-note">Frontend demo only — this form isn't connected to a submission service.</p>
+      </form>
+    </section>
+    <section class="contact-banner"><span>☀</span><p>No pressure. No complicated stuff.<br><strong>Just a good conversation.</strong></p><span>☀</span></section>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">s</span>solara<span class="brand-dot">.</span></a><p>Good energy for a brighter tomorrow.</p><span>© 2025 Solara Energy</span></footer>
+</body>
+</html>
